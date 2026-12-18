@@ -161,13 +161,13 @@ section.block{padding-block:clamp(56px,8vw,104px)}
 .vcard h3{font-family:var(--f-body);font-weight:600;font-size:1.02rem;line-height:1.35;margin-top:12px;letter-spacing:0}
 .vcard p{font-size:.9rem;color:var(--ink-2);margin-top:4px}
 .side-videos{display:grid;gap:24px}
-.shorts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:40px}
+.shorts{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:16px;margin-top:40px}
 .shorts .vcard img{aspect-ratio:9/16}
 .shorts .vcard h3{font-size:.9rem}
 .midia{margin-top:48px}.midia .eyebrow{margin-bottom:14px}.midia-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .midia .vcard{display:grid;grid-template-columns:200px 1fr;gap:16px;align-items:start}.midia .vcard h3{margin-top:0}
 @media (max-width:700px){.midia-list{grid-template-columns:1fr}.midia .vcard{grid-template-columns:140px 1fr}}
-@media (max-width:900px){.video-feature{grid-template-columns:1fr}.shorts{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:900px){.video-feature{grid-template-columns:1fr}.shorts{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:38%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}.shorts .vcard{scroll-snap-align:start}}
 
 /* sobre */
 .about{display:grid;grid-template-columns:340px 1fr;gap:clamp(24px,5vw,64px);align-items:start}
@@ -424,6 +424,7 @@ footer.foot nav{display:flex;gap:18px;flex-wrap:wrap}
       </div>
       <div class="shorts">
         <a class="vcard" href="https://youtube.com/shorts/F7A-plmiRD4" target="_blank" rel="noopener"><div class="thumb"><img src="img/v-apresentacao.jpg" alt="Thiago Damasco se apresenta" loading="lazy" width="540" height="960"><span class="dur">1:56</span></div><h3>Quem é Thiago Damasco</h3></a>
+        <a class="vcard" href="https://youtube.com/shorts/N63EKbjkkSA" target="_blank" rel="noopener"><div class="thumb"><img src="img/c-palestra.jpg" alt="Thiago Damasco no palco, com microfone, diante da plateia" loading="lazy" width="360" height="640"><span class="dur">0:20</span></div><h3>Palestra acende. Rotina sustenta.</h3></a>
         <a class="vcard" href="https://youtube.com/shorts/TpUiybDecE0" target="_blank" rel="noopener"><div class="thumb"><img src="img/c-meta.jpg" alt="" loading="lazy" width="360" height="640"><span class="dur">0:57</span></div><h3>Meta batida às 19h</h3></a>
         <a class="vcard" href="https://youtube.com/shorts/O3Zf3Go84yc" target="_blank" rel="noopener"><div class="thumb"><img src="img/c-isopor.jpg" alt="" loading="lazy" width="360" height="640"><span class="dur">1:24</span></div><h3>O dia em que voltei com o isopor cheio</h3></a>
         <a class="vcard" href="https://youtube.com/shorts/gwBLtNR1Fyo" target="_blank" rel="noopener"><div class="thumb"><img src="img/c-refem.jpg" alt="" loading="lazy" width="360" height="640"><span class="dur">0:55</span></div><h3>Você não tem um vendedor. Tem um refém</h3></a>
@@ -457,6 +458,13 @@ footer.foot nav{display:flex;gap:18px;flex-wrap:wrap}
         <div>
           <blockquote class="long"><p>“Tivemos o Thiago Damasco conosco em duas oportunidades, em eventos de diferentes portes: no GEduc, principal congresso de líderes educacionais do Brasil, e também em nosso Fórum de Captação e Permanência de Alunos, focado em gestores das áreas de marketing e comercial de instituições de ensino.</p><p>Nas duas ocasiões, ele foi excelente! Com uma didática muito clara, conteúdo consistente, dados relevantes e temas instigantes, o Thiago consegue envolver o público, despertar reflexões e manter a atenção do começo ao fim.</p><p>Recomendo muito a palestra do Thiago para você, sua instituição ou empresa!”</p></blockquote>
           <figcaption><b>Thalita Chrispim</b>Gerente de Operações e Relacionamentos, Humus Educação (realizadora do GEduc)</figcaption>
+        </div>
+      </figure>
+      <figure class="depo txt">
+        <div class="who"><b>Sinergia Experience</b><span>Edições de 2022 a 2025: capacitação e treinamento das equipes comerciais e de atendimento do grupo Sinergia Educação.</span></div>
+        <div>
+          <blockquote class="long"><p>“O trabalho do Thiago Damasco à frente da área comercial do Sinergia Educação foi de excelência. Construímos o departamento comercial do grupo, unindo visão estratégica, processos estruturados e inovação orientada a dados.</p><p>Atuamos em parceria no desenvolvimento e na implementação de projetos voltados para a capacitação e treinamento de colaboradores, sempre com foco na melhoria contínua do atendimento, na valorização da equipe e no fortalecimento dos resultados de captação e retenção. Indico d+!”</p></blockquote>
+          <figcaption><b>Reinaldo Pereira</b>CEO, Sinergia Educação</figcaption>
         </div>
       </figure>
     </div>
